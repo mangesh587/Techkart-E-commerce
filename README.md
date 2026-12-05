@@ -1,14 +1,4 @@
-# 🛒 TechKart – E-Commerce Web Application
-
-\<p align="center">   \<b>A Full-Stack E-Commerce Platform Built with React, Node.js, Express and MongoDB.\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-8-646CFF?logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-API-000000?logo=express&logoColor=white](https://img.shields.io/badge/Express.js-API-000000?logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Deployed-success](https://img.shields.io/badge/Status-Deployed-success)" /> \</p>
-
-\<p align="center">
-&#x20; \<a href="[https://mangesh587.github.io/Techkart/](https://mangesh587.github.io/Techkart/)">Live Demo\</a> •
-&#x20; \<a href="[https://github.com/mangesh587/Techkart](https://github.com/mangesh587/Techkart)">GitHub Repository\</a>
-\</p>
-
+# 🛒 TechKart : E-Commerce Web Application
 ---
 
 ## 📌 Project Overview
