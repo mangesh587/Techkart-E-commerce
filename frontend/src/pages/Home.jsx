@@ -73,8 +73,7 @@ function Home() {
 
        <div className="hero-image">
   <img
-    src="Techkart-E-commerce/Image
-/logo.png/"
+    src="/Techkart-E-commerce/Image/logo.png/"
     alt="TechKart Electronics"
   />
 </div>
