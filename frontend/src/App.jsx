@@ -16,7 +16,7 @@ import MyOrders from "./pages/MyOrders";
 
 function App() {
   return (
-    <BrowserRouter basename="/Techkart-E-commerce/9">
+    <BrowserRouter basename="/Techkart-E-commerce/">
       <Navbar />
 
       <Routes>
