@@ -72,10 +72,12 @@ function Home() {
         </div>
 
        <div className="hero-image">
-  <img
-    src="logo.png"
-    alt="TechKart Electronics"
-  />
+  
+<img
+  src={`${import.meta.env.BASE_URL}Images/logo.png`}
+  alt="TechKart Electronics"
+/>
+         
 </div>
       </section>
 
